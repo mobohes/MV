@@ -82,6 +82,7 @@ jobs:
         key: libaether-${{ runner.os }}-${{ env.NDK_HOME }}-${{ steps.rust-toolchain.outputs.cachekey }}-${{ hashFiles('.git/modules/aether/HEAD') }}-${{ hashFiles('compile-aether.sh') }}
 
     - name: Build libaether
+      timeout-minutes: 45
       if: steps.cache-libaether-restore.outputs.cache-hit != 'true'
       run: |
         bash compile-aether.sh
