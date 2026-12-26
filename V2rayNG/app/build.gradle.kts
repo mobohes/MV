@@ -149,7 +149,7 @@ androidComponents {
                 // PattNG: GitHub lists a release's files by name, and a version starts with a digit, which sorts
                 // before "fdroid": the F-Droid files come after the others. The app's update check finds its file
                 // by "fdroid" and the ABI anywhere in the name, see UpdateCheckerManager.getDownloadUrl.
-                if (isFdroid) "PattNG_fdroid_${versionName}_${abi}.apk" else "PattNG_${versionName}_${abi}.apk"
+                if (isFdroid) "MV_fdroid_${versionName}_${abi}.apk" else "MV_${versionName}_${abi}.apk"
             })
 
             val abiVersionCode = abiVersionCodes[abi] ?: return@forEach
