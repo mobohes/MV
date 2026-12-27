@@ -176,7 +176,7 @@ object AppConfig {
     const val AUTHOR_ID = "@mvchannel_support"
     const val AUTHOR_TELEGRAM_URL = "https://t.me/mvchannel_support"
 
-    const val DELAY_TEST_URL = "https://1.1.1.1/generate_204"
+    const val DELAY_TEST_URL = "https://www.gstatic.com/generate_204"
     const val DELAY_TEST_URL2 = "https://www.google.com/generate_204"
     const val OBSERVATORY_LEAST_PING_INTERVAL = "3m"
     const val OBSERVATORY_LEAST_LOAD_INTERVAL = "5m"
