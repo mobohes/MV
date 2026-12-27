@@ -14,4 +14,4 @@
 
 ID: @patterniha
 
-Telegram Channel: https://t.me/patt_channel_x
+Telegram Channel: https://t.me/mobohes_vpn
